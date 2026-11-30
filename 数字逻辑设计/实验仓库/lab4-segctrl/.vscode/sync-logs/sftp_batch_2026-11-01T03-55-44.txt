@@ -1,0 +1,5 @@
+cd /workspace
+mkdir src
+cd src
+put -r /cygdrive/c/Users/LENOVN/Desktop/seg8ctrl/src/*
+bye

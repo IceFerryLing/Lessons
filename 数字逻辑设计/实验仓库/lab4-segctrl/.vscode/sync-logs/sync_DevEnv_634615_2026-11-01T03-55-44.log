@@ -1,0 +1,38 @@
+
+========== 2026/11/1 11:55:44 ==========
+正在同步代码到 DevEnv_634615...
+本地路径: c:\Users\LENOVN\Desktop\seg8ctrl\src
+远程路径: /workspace/src
+
+同步方式: SFTP
+
+执行命令: c:/Users/LENOVN/.vscode/extensions/openlibing.resourcemanager-0.0.35/out/tools/bin/bash.exe -c 'cd /cygdrive/c/Users/LENOVN/Desktop/seg8ctrl/src && tar czf - . | MSYS_NO_PATHCONV=1 c:/Users/LENOVN/.vscode/extensions/openlibing.resourcemanager-0.0.35/out/tools/bin/ssh.exe -i /cygdrive/c/Users/LENOVN/.ssh/id_rsa -o IdentitiesOnly=yes -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o GlobalKnownHostsFile=/dev/null -o ProxyCommand="c:/Users/LENOVN/.vscode/extensions/openlibing.resourcemanager-0.0.35/out/tools/bin/ssh.exe -i /cygdrive/c/Users/LENOVN/.ssh/id_rsa -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o GlobalKnownHostsFile=/dev/null -W %h:%p -p 2222 jump@113.47.8.48" -p 22 root@179.132.55.33 "mkdir -p /workspace/src && cd /workspace/src && tar xzf -"'
+
+bash.exe: warning: could not find /tmp, please create!
+bash.exe: warning: could not find /tmp, please create!
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.132.55.33' (ED25519) to the list of known hosts.
+
+✅ 代码同步完成！耗时: 4.02秒
+
+开始处理换行符...
+项目目录: /workspace/src/src
+Python文件命令: if which dos2unix > /dev/null 2>&1; then find /workspace/src/src -name \*.py -type f -exec dos2unix -f {} + && echo "PY_DOS2UNIX_DONE" || echo "PY_DOS2UNIX_EXEC_FAILED"; else find /workspace/src/src -name \*.py -type f -exec sed -i 's/\r$//' {} + && echo "PY_DOS2UNIX_DONE" || echo "PY_DOS2UNIX_EXEC_FAILED"; fi
+Shell文件命令: if which dos2unix > /dev/null 2>&1; then find /workspace/src/src -name \*.sh -type f -exec dos2unix -f {} + && echo "SH_DOS2UNIX_DONE" || echo "SH_DOS2UNIX_EXEC_FAILED"; else find /workspace/src/src -name \*.sh -type f -exec sed -i 's/\r$//' {} + && echo "SH_DOS2UNIX_DONE" || echo "SH_DOS2UNIX_EXEC_FAILED"; fi
+⚠️ Python 文件换行符处理执行失败
+输出信息: PY_DOS2UNIX_EXEC_FAILED
+bash.exe: warning: could not find /tmp, please create!
+bash.exe: warning: could not find /tmp, please create!
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.132.55.33' (ED25519) to the list of known hosts.
+find: '/workspace/src/src': No such file or directory
+
+⚠️ Shell 文件换行符处理执行失败
+输出信息: SH_DOS2UNIX_EXEC_FAILED
+bash.exe: warning: could not find /tmp, please create!
+bash.exe: warning: could not find /tmp, please create!
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.132.55.33' (ED25519) to the list of known hosts.
+find: '/workspace/src/src': No such file or directory
+
+❌ 换行符处理失败
